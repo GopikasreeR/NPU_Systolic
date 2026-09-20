@@ -1,8 +1,7 @@
 # Edge-AI NPU Core: 8x8 INT4 Systolic Array
 
 A small, tapeout-ready hardware AI accelerator: an 8x8 weight-stationary systolic array for INT4 matrix
-multiplication, implemented in SystemVerilog and hardened to GDSII on the SkyWater 130nm PDK as a
-[Tiny Tapeout](https://tinytapeout.com/) project.
+multiplication, implemented in SystemVerilog and hardened to GDSII on the SkyWater 130nm PDK.
 
 | | |
 |---|---|
@@ -51,9 +50,9 @@ Tiny Tapeout pinout definition.
 │   ├── tb.v                    Verilog test harness / DUT instantiation
 │   └── Makefile
 ├── docs/
-│   ├── info.md                 Tiny Tapeout project datasheet (how it works / how to test)
+│   ├── info.md                 (how it works / how to test)
 │   └── images/gds_render.png   Routed GDSII layout render
-└── info.yaml                Tiny Tapeout project + pinout definition
+└── info.yaml                   pinout definition
 ```
 
 
