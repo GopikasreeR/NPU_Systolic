@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
   title:        "Edge-AI NPU Core (8x8 Systolic Array)"
-  author:       "R Naga Arjun"
+  author:       "R Gopikasree"
   discord:      ""      # Leave blank if you don't use Discord
   description:  "8x8 INT4 weight-stationary systolic array for edge AI matrix multiplication."
   language:     "SystemVerilog"
